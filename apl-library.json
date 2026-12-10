@@ -3,7 +3,7 @@
  "package": "toronado",
  "version": "1.0.0",
  "title": "مكتبة toronado للغة APL",
- "description": "مكتبة toronado للغة APL. كلمات عربية للغة APL تلف حزمة toronado.",
+ "description": "دمج أنماط CSS داخل صفحات HTML بأسماء عربية: القواعد والخصائص.",
  "entry": "toronado_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
